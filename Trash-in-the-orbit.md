@@ -2,6 +2,9 @@
 
 ![](https://github.com/fxnnxc/analyse_pybullet/blob/main/assets/orbit1.gif)
 
+Implementation of perfect circle movement by using force.
+
+
 # [Multi Agent Case](https://github.com/fxnnxc/analyse_pybullet/blob/main/examples/5_rotation_physics_multiple.py)
 
 ```python
