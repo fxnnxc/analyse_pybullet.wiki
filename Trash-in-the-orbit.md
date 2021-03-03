@@ -3,7 +3,8 @@
 ![](https://github.com/fxnnxc/analyse_pybullet/blob/main/assets/orbit1.gif)
 
 # [Multi Agent Case](https://github.com/fxnnxc/analyse_pybullet/blob/main/examples/5_rotation_physics_multiple.py)
-```
+
+```python
 import pybullet as p 
 import pybullet_data
 import time 
