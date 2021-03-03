@@ -10,3 +10,4 @@
 ### Examples 
 
 * [2D discrete in 3D continuous space](https://github.com/fxnnxc/analyse_pybullet/wiki/2D-Discrete-in-3D-continuous-bullet-Physical-Engine)
+* [Rotation on the orbit](https://github.com/fxnnxc/analyse_pybullet/wiki/Trash-in-the-orbit)
