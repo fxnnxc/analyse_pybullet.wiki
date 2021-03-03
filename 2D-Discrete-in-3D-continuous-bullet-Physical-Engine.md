@@ -1,5 +1,4 @@
 
-# 2D Discrete in 3D continuous bullet Physical Engine 
 
 Pybullet에서는 External Force를 객체에게 줄 수 있습니다. Force에 의해서 Velocity가 바뀌게 되므로, 지속적으로 힘을 가한다면 객체는 움직이지만,  2D 상에서 Discrete 하게 움직이지는 않습니다. 
 
